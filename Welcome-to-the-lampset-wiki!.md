@@ -29,7 +29,26 @@ The **lampset** binary is the bringing together of all of the knowledge acquired
 
 # How it works
 
-**lampset** 
+**lampset** is an encapsulation of various `bash` commands and concepts that are applied when setting up a LAMP stack on Ubuntu Server or its variants.
+
+The following are more or less the steps that are taken during the provisioning process. Some of the steps require human intervention, so you need to stick around for the duration of the setup.
+
+- Perform a system upgrade to ensure that every package is up to date.
+- Register *ppa:ondrej/php* and *ppa:ondrej/apache2* Personal Package Archives (PPAs) that will act as official repositories for PHP and Apache2 respectively.
+- Install Apache, MySQL and support modules.
+- Install PHP versions **php5.6**, **php7.1**, **php7.2**, **php7.3**, **php7.4** and **php8.0**.
+- For each PHP version install various extension modules that are commonly used in a web development environment but not in the core package. Additionally install the respective PHP-FPM module as well.
+- Configure the default PHP version to be used by `apache2`.
+- Run `mysql_secure_installation` to set up root account details and default configuration of MySQL server.
+- Fix `mysql` configuration so that clients like WorkBench can connect to it without running into `Access Denied/Permission" issues.
+- Install some opinionated packages that I always need namely [Composer](https://getcomposer.org), [Symfony CLI](https://symfony.com/download) and [`wkhtmltopdf`](https://wkhtmltopdf.org/).
+
+# Post Installation
+
+After the setup is complete, I recommend you install my other package called [`lampset-vhost-add`](). This will allow you to easily add virtual hosts for your various projects and at the same time specify the PHP versions these need to run on.
+
+# References
+
 
 
 
