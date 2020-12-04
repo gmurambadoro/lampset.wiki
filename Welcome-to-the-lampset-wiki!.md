@@ -47,6 +47,16 @@ The following are more or less the steps that are taken during the provisioning 
 
 After the setup is complete, I recommend you install my other package called [`lampset-vhost-add`](https://github.com/gmurambadoro/lampset-vhost-add). This will allow you to easily add virtual hosts for your various projects and at the same time specify the PHP versions these need to run on.
 
+```
+$ cd ~
+$ git clone git@github.com:gmurambadoro/lampset-vhost-add.git
+$ cd lampset-vhost-add/
+$ chmod +x lampset-vhost-add
+$ sudo mv lampset-vhost-add /usr/local/bin/vhost-add
+$ vhost-add --help
+$ vhost-add --interactive
+```
+
 # References
 
 
