@@ -25,6 +25,7 @@ The **lampset** binary is the bringing together of all of the knowledge acquired
 # Supported Platforms
 
 - Ubuntu-based Linux operating systems e.g. [Linux Mint](https://linuxmint.com) and [Ubuntu Server](https://ubuntu.com/download/server). 
+- All other operating systems (e.g. Mac, Windows) are supported via [VirtualBox](https://virtualbox.org). The only requirement is that the guest operating system needs to be [Ubuntu Server](https://ubuntu.com/download/server).
 
 # How it works
 
