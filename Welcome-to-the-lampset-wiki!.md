@@ -7,7 +7,7 @@
 - (L)inux: Ubuntu-based distribution e.g. Linux Mint, Ubuntu Server and Ubuntu Server on VirtualBox
 - (A)pache2 - latest version
 - (M)ySQL version 5.7
-- (P)HP - from version **php5.6** up to **php8.0**.
+- (P)HP versions **php5.6**, **php7** and **php8.0**.
 	- PHP-FPM allows you to run multiple sites running under different PHP versions at the same time.
 
 For general-purpose web development support, the following packages are also installed:
