@@ -1,8 +1,8 @@
-Welcome to the lampset wiki!
+# Introduction
 
 **lampset** is a LAMP stack provisioning script specifically targeting Ubuntu-based distributions, for example **Linux Mint**, **Ubuntu Server** and **Ubuntu Server on VirtualBox**.
 
-## Features
+# Features
 
 - (L)inux: Ubuntu-based distribution e.g. Linux Mint, Ubuntu Server and Ubuntu Server on VirtualBox
 - (A)pache2 - latest version
@@ -17,5 +17,5 @@ For general-purpose web development support, the following packages are also ins
 - **wkhtmltopdf** for conversion of HTML to PDF files.
 
 
-## Installation On VirtualBox
+
 
