@@ -43,6 +43,17 @@ The following are more or less the steps that are taken during the provisioning 
 - Fix `mysql` configuration so that clients like WorkBench can connect to it without running into `Access Denied/Permission" issues.
 - Install some opinionated packages that I always need namely [Composer](https://getcomposer.org), [Symfony CLI](https://symfony.com/download) and [`wkhtmltopdf`](https://wkhtmltopdf.org/).
 
+# Installation
+
+To setup the LAMP server simply clone this repository and execute the `lampset.py` file. In this example I have cloned into the `/tmp/` directory because this script should only be run once. The system will delete the contents of `/tmp/` on next boot. 
+
+```
+$ cd /tmp/
+$ git clone git@github.com:gmurambadoro/lampset.git
+$ cd lampset/
+$ python3 lampset.py
+```
+
 # Post Installation
 
 After the setup is complete, I recommend you install my other package called [`lampset-vhost-add`](https://github.com/gmurambadoro/lampset-vhost-add). This will allow you to easily add virtual hosts for your various projects and at the same time specify the PHP versions these need to run on.
@@ -57,7 +68,6 @@ $ vhost-add --help
 $ vhost-add --interactive
 ```
 
-# References
 
 
 
